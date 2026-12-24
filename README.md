@@ -37,3 +37,32 @@ Initially architected for direct GNSS-Cellular positioning via a SIM A7670C modu
        |  (GPIO 19)[o]------------------->[RX]  (GREEN)
        |                                       |
        +---------------------------------------+
+
+       ## Hardware Prototype
+
+|                                   |
++-----------------------------------+
+```
+
+## Hardware Prototype
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9d30575c-f77b-4427-9bf5-83c0681ce120" alt="ESP32 Cellular IoT Tracker - View 1" width="320" />
+  &nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/78191d12-9a56-4cd9-b810-356d9fd46e93" alt="ESP32 Cellular IoT Tracker - View 2" width="320" />
+</p>
+
+<p align="center">
+  <em>ESP32 + SIMCom A7670C LTE cellular modem + BN-220 GNSS receiver prototype</em>
+</p>
+## Bill of Materials (BOM)
+
+| Component | Model / Specification | Qty | Role in Architecture |
+| :--- | :--- | :---: | :--- |
+| **Microcontroller** | ESP32 Development Board (Dual-Core, Wi-Fi/BLE) | 1 | Core MCU handling UART parsing, HTTP GET telemetry, and fallback logic |
+| **Cellular Modem** | SIMCom A7670C 4G LTE Module + SMA Antenna | 1 | Cellular data uplink for continuous field telemetry independent of Wi-Fi |
+| **GNSS Receiver** | Beitian BN-220 GPS/GLONASS Module | 1 | Real-time NMEA coordinate acquisition with fast Time-To-First-Fix (TTFF) |
+| **Prototyping Boards** | 400-Point Solderless Breadboards | 2 | Modular circuit assembly and power rail distribution |
+| **Interconnects** | Male-to-Male / Male-to-Female Jumper Wires | 1 set | UART (`TX`/`RX`) and `5V`/`GND` bus connections |
+| **Power & Programming** | Micro-USB / USB-C Cable + Battery Holder | 1 | Firmware flashing, serial debugging, and portable field power |
+| **Test & Diagnostics** | UNI-T UT890D+ True RMS Digital Multimeter | 1 | Rail voltage verification, continuity checks, and current draw testing |
